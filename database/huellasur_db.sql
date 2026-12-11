@@ -1,7 +1,7 @@
 DROP DATABASE IF EXISTS huellasur_db;
 CREATE DATABASE huellasur_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE huellasur_db;
-
+##base de datos
 CREATE TABLE tutor (
     rut VARCHAR(12) PRIMARY KEY,
     nombre_completo VARCHAR(100) NOT NULL,
