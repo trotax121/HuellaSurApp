@@ -1,3 +1,4 @@
+##ponerse vio linea1
 DROP DATABASE IF EXISTS huellasur_db;
 CREATE DATABASE huellasur_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE huellasur_db;
