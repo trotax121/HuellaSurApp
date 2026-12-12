@@ -16,3 +16,7 @@ Aplicación de escritorio desarrollada en **Java 17 + JavaFX 21 + Maven + MySQL 
 1. Abrir **MySQL Workbench**, cargar y ejecutar el script `database/huellasur_db.sql`.
 2. Verificar las credenciales de conexión en `src/main/java/cl/duoc/huellasur/util/ConexionDB.java`.
 3. Abrir el proyecto en **IntelliJ IDEA**, sincronizar Maven y ejecutar la clase **`Launcher.java`**.
+
+---
+---
+*Proyecto redy para la defens*
